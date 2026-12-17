@@ -1,0 +1,127 @@
+(footprint "pin_power_3p"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "56582ec1-63dd-4b1d-86d8-3f29c605e043")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "pin_power_3p"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "25e11a0a-7015-4e89-bb41-a1f618711acd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11006bf3-8f06-49a0-912e-251fc83175dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eca0df4a-9dd7-4ce1-ac69-652fa710b9fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start 0.85 2.5)
+		(end -0.85 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a9466d75-26f3-4d38-8624-47aacbbf92fa")
+	)
+	(fp_rect
+		(start 5.9 2.5)
+		(end 4.2 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d5fb15aa-0b38-4949-b707-3624de7a2b52")
+	)
+	(fp_rect
+		(start 12.7 2.54)
+		(end -2.54 -5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "53e84ac0-0c8a-4b4e-a7be-2ba788688e1e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3b8f69d4-aee4-429e-972d-4249c71400dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 1.8 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f21cafaf-cc61-47b7-a84d-df4a993ab913")
+	)
+	(pad "2" thru_hole oval
+		(at 5.08 0)
+		(size 1.8 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "127e1413-fdc8-4953-982f-066fcfd8628b")
+	)
+	(pad "3" thru_hole oval
+		(at 10.16 0)
+		(size 1.8 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1c239d3a-28ef-4dc0-9fa9-e337582fc747")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,148 @@
+(footprint "cap_470uF"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.Paste")
+		(uuid "11424fa3-52cb-4f2a-b4e9-7bad2fb65662")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "cap_470uF"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "02b56665-42d0-4506-8bde-69061c4cd624")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2883d29a-c264-44bf-9409-9e3812fcd824")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01bd6171-e4e9-4f14-b6f9-a20430efb80f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start 1.27 -3.170001)
+		(end 1.27 3.13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "be519261-c968-42a9-8619-3d96c97bf965")
+	)
+	(fp_arc
+		(start 1.27 -3.170001)
+		(mid 4.420001 -0.02)
+		(end 1.27 3.130001)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4d848716-a0b4-4e79-9eaa-33137cbe8baa")
+	)
+	(fp_circle
+		(center 1.27 -0.02)
+		(end 4.42 -0.02)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "be3368d8-8189-4d66-b158-70fede180726")
+	)
+	(fp_text user "_"
+		(at 2.04 -1.49 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "eac0f201-c7ec-4ad2-93a3-a1b538a20a2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "+"
+		(at -0.74 -1.03 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f2011df2-ed02-46fc-9f63-be8aa61233f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2b9e62e6-7595-4084-8d2f-e0156fda5ecd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ce022dd5-e99c-498d-8b22-a0a5b7edb5a5")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.6 1.6)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a0df7bab-5711-43e5-983d-6d8b0e27149b")
+	)
+	(group ""
+		(uuid "7c4edc7f-8546-41b1-8bdf-005ded0ad238")
+		(members "4d848716-a0b4-4e79-9eaa-33137cbe8baa" "be519261-c968-42a9-8619-3d96c97bf965")
+	)
+	(embedded_fonts no)
+)
